@@ -1,10 +1,18 @@
 body {
     font-family: 'Roboto', sans-serif;
     display: flex;
+    flex-direction: column;
+    margin: 0;
+    min-height: 100dvh;
 }
 
 .hero {
     background-color: #1F2937;
+    padding: 20px 250px 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 50px;
 }
 
 .logo {
@@ -26,6 +34,11 @@ a, .sub {
 button {
     background-color: #3882F6;
     color: #F9FAF8;
+    padding: 10px 25px;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    border-color: #3882F6;
 }
 
 a {
@@ -34,4 +47,31 @@ a {
 
 ul {
     list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+}
+
+.subhero {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex: 1;
+    justify-content: space-between;
+}
+
+.subcontent {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.subhero img {
+    max-width: 100%;;
+    height: auto;
+    display:flex;
 }
