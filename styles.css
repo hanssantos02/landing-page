@@ -8,11 +8,17 @@ body {
 
 .hero {
     background-color: #1F2937;
-    padding: 20px 250px 100px;
+    padding: 10px 25% 100px;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    gap: 50px;
+    gap: 80px;
+}
+
+.header .subhero {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
 }
 
 .logo {
@@ -71,7 +77,6 @@ ul {
     flex-direction: column;
     gap: 10px;
     flex: 1;
-    padding: 50px 0;
 }
 
 .placeholder {
@@ -89,8 +94,8 @@ ul {
     display: flex;
     flex-direction: column;
     align-items: center;
-    padding: 20px 250px 100px;
     gap: 30px;
+    margin: 60px;
 }
 
 .info-header {
@@ -123,4 +128,84 @@ ul {
 
 .subtext {
     text-align: center;
+}
+
+.quote {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #E5E7EB;
+    padding: 100px 0 70px;
+}
+
+.main-quote {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 300;
+    font-style: italic;
+    max-width: 800px;
+}
+
+.author {
+    font-weight: bold;
+    text-align: right;
+    width: 100%;
+    max-width: 800px;
+    font-size: 24px;
+}
+
+.call-header {
+    background-color: #3882F6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 0;
+    border-radius: 10px;
+    margin: 50px auto;
+    max-width: 1000px;
+    width: 90%;
+}
+
+.call-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    max-width: 1000px;
+    padding: 0 100px;
+}
+
+.call {
+    display: flex;
+    flex-direction: column;
+    
+}
+
+.call p {
+    margin: 0;
+}
+
+.main-call {
+    font-size: 24px;
+    font-weight: bold;
+    color: #F9FAF8;
+}
+
+.sub-call {
+    color: #E5E7EB;
+}
+
+.call-container button {
+    border: 2px solid #F9FAF8;
+}
+
+.footer {
+    background-color: #1F2937;
+    display: flex;
+    justify-content: center;
+}
+
+.footer-text {
+    color: #E5E7EB;
+    padding: 50px;
 }
